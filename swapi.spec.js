@@ -13,5 +13,7 @@ test("Deve visualizar informações de cadastro, quando buscar por uma pessoa ex
 });
 
 test("Deve receber uma mensagem de erro, quando buscar por uma pessoa inexistente", async () => {
-    
+    const resposta = await request('https://swapi.info/api').get('/people/9999');
+  
+  expect(resposta.status).toBe(404);
 });
