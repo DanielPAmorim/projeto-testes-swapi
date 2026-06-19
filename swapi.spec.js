@@ -1,12 +1,13 @@
 const request = require('supertest');
 
-test('', async () => {
-  // https://swapi.dev/api
-  // /people/1
-
+test('Deve visualizar informações de cadastro, quando buscar por uma pessoa existente', async () => {
   const resposta = await request('https://swapi.info/api').get('/people/1');
 
-  // Agora a resposta não será undefined, pois o 'await' fez o código esperar
-  console.log(resposta.status);
-  console.log(resposta.body);
+  expect(resposta.status).toBe(200);
+  
+  expect(resposta.body.films).toBeDefined();
+  
+  expect(resposta.body.vehicles.length).toBeGreaterThan(0);
+  
+  expect(resposta.body.name).toBe('Luke Skywalker');
 });
