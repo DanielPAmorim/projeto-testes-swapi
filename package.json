@@ -1,0 +1,24 @@
+{
+  "name": "projeto-testes-swapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DanielPAmorim/projeto-testes-swapi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DanielPAmorim/projeto-testes-swapi/issues"
+  },
+  "homepage": "https://github.com/DanielPAmorim/projeto-testes-swapi#readme",
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "supertest": "^7.2.2"
+  }
+}
